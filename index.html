@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="<!en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOIR | Personal Dashboard</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h1 class="logo">NOIR<span>.</span></h1>
+
+            <nav>
+                <a href="#" class="active">Overview</a>
+                <a href="#tasks">My Tasks</a>
+                <a href="#study-tracker">Study Tracker</a>
+                <a href="#notes">Notes</a>
+                <a href="#statistics">Statistics</a>
+                <a href="#task-history">Task History</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                Personal Workspace
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div class="date-widget">
+    <h2 id="clock">00:00:00</h2>
+    <p id="date"></p>
+</div>
+                <div>
+                    <p class="subtitle">YOUR PERSONAL SPACE</p>
+                    <h2>Dashboard</h2>
+                </div>
+
+                <div class="profile">
+                    S
+                </div>
+            </header>
+
+            <!-- Welcome Section -->
+            <section class="welcome">
+                <p class="subtitle">WELCOME BACK</p>
+                <h1>Make today count.</h1>
+                <p>Your space. Your goals. Your progress.</p>
+            </section>
+
+            <!-- Dashboard Cards -->
+            <section class="cards">
+
+                <div class="card">
+                    <p>Tasks Completed</p>
+                    <h2 id="completed-count">0</h2>
+                </div>
+
+                <div class="card">
+                    <p>Pending Tasks</p>
+                    <h2 id="pending-count">0</h2>
+                </div>
+
+                <div class="card">
+                    <p>Study Sessions</p>
+                    <h2>0</h2>
+                </div>
+
+            </section>
+
+            <!-- Tasks -->
+            <section class="tasks-section" id="tasks">
+
+                <h2>Today's Tasks</h2>
+
+                <div class="task-input">
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="What needs to be done?"
+                    >
+
+                    <button id="add-task">Add task +</button>
+                </div>
+
+                <ul id="task-list"></ul>
+
+            </section>
+<section class="study-section" id="study-tracker">
+
+    <h2>Study Tracker</h2>
+
+    <p class="study-description">
+        Track your learning progress.
+    </p>
+
+    <div class="study-summary">
+
+        <div class="study-card">
+            <p>Total Study Time</p>
+            <h3 id="total-time">0h 0m</h3>
+        </div>
+
+        <div class="study-card">
+            <p>Study Sessions</p>
+            <h3 id="session-count">0</h3>
+        </div>
+
+    </div>
+
+    <div class="study-form">
+
+        <h3>New Study Session</h3>
+
+        <select id="study-subject">
+            <option value="Mathematics">Mathematics</option>
+            <option value="Physics">Physics</option>
+            <option value="Chemistry">Chemistry</option>
+            <option value="Geometry">Geometry</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <input
+            type="number"
+            id="study-minutes"
+            placeholder="Duration in minutes"
+            min="1"
+        >
+
+        <button id="add-session">
+            Save Session +
+        </button>
+
+    </div>
+
+    <div class="study-history">
+
+        <h3>Recent Sessions</h3>
+
+        <ul id="study-list"></ul>
+
+    </div>
+
+</section>
+<!-- NOTES -->
+<section class="notes-section" id="notes">
+    <h2>My Notes</h2>
+    <p class="notes-description">Your thoughts, organized.</p>
+
+    <div class="notes-form">
+        <input type="text" id="note-title" placeholder="Note title">
+        <textarea id="note-content" placeholder="Write your note..."></textarea>
+        <button id="save-note">Save Note +</button>
+    </div>
+
+    <div class="notes-list">
+        <h3>Saved Notes</h3>
+        <ul id="notes-container"></ul>
+    </div>
+</section>
+<!-- STATISTICS -->
+<section class="statistics-section" id="statistics">
+    <h2>Statistics</h2>
+    <p class="statistics-description">Your productivity at a glance.</p>
+
+    <div class="statistics-grid">
+        <div class="stat-card">
+            <p>Tasks Completed</p>
+            <h3 id="stat-completed">0</h3>
+        </div>
+
+        <div class="stat-card">
+            <p>Pending Tasks</p>
+            <h3 id="stat-pending">0</h3>
+        </div>
+
+        <div class="stat-card">
+            <p>Total Study Time</p>
+            <h3 id="stat-study-time">0h 0m</h3>
+        </div>
+
+        <div class="stat-card">
+            <p>Saved Notes</p>
+            <h3 id="stat-notes">0</h3>
+        </div>
+    </div>
+</section>
+<section class="history-section" id="task-history">
+
+    <h2>Task History</h2>
+
+    <p class="history-description">Review your previous tasks.</p>
+
+    <div id="history-container"></div>
+
+</section>
+        </main>
+
+    </div>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+<ul id="task-list"></ul>
+
+</section>
+<!-- STUDY TRACKER -->
+
